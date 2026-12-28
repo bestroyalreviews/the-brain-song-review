@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bestroyalreviews.github.io/the-brain-song-review/sitemap.xml
